@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Professional Portfolio - Computer Engineer & AI/Data Specialist | Software Engineering, Data Analytics, Computer Vision">
+    <title>Portfolio | Computer Engineer & AI Specialist</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+    <!-- Matrix Canvas Background -->
+    <canvas id="matrix-bg"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">Eng.Abdelhalim Garfy</span>
+                <span class="logo-bracket">/&gt;</span>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#tech-stack" class="nav-link">Tech Stack</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#academic" class="nav-link">Academic Work</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-greeting" data-aos="fade-up">
+                    <span class="code-bracket">&lt;</span>Hello World<span class="code-bracket">/&gt;</span>
+                </div>
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                    <span class="gradient-text">Computer Engineer</span><br>
+                    <span class="hero-amp">&</span> AI/Data Specialist
+                </h1>
+                <p class="hero-tagline" data-aos="fade-up" data-aos-delay="200">
+                    Engineering Intelligence — From Silicon to Systems
+                </p>
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
+                    Bridging the gap between low-level hardware logic and high-level AI/Data solutions.<br>
+                    Specialized in Computer Vision, Data Engineering, and Signal Processing.
+                </p>
+                <div class="hero-cta" data-aos="fade-up" data-aos-delay="400">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get In Touch</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual" data-aos="fade-left" data-aos-delay="500">
+                <div class="tech-orbit">
+                    <div class="orbit-ring ring-1"></div>
+                    <div class="orbit-ring ring-2"></div>
+                    <div class="orbit-ring ring-3"></div>
+                    <div class="orbit-center">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <div class="orbit-icon icon-1"><i class="fas fa-brain"></i></div>
+                    <div class="orbit-icon icon-2"><i class="fas fa-database"></i></div>
+                    <div class="orbit-icon icon-3"><i class="fas fa-eye"></i></div>
+                    <div class="orbit-icon icon-4"><i class="fas fa-code"></i></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">// About Me</span>
+                <h2 class="section-title">Engineering <span class="gradient-text">Excellence</span></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <div class="about-card glass-card">
+                        <div class="card-header">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h3>Professional Background</h3>
+                        </div>
+                        <p>
+                            As a <strong>Computer Engineer</strong> with deep expertise in AI and Data Science, I
+                            specialize in solving complex technical problems that span the entire technology stack—from
+                            low-level hardware interfaces to sophisticated machine learning systems.
+                        </p>
+                        <p>
+                            My unique strength lies in understanding and integrating multiple layers of computing:
+                            hardware logic (VHDL, Assembly), signal processing (DSP, MATLAB), systems programming (C++),
+                            and cutting-edge AI/ML technologies (Computer Vision, Deep Learning).
+                        </p>
+                        <p>
+                            I bring <strong>engineering rigor</strong> to every project, whether architecting
+                            multi-tenant databases, building real-time computer vision systems, or designing business
+                            intelligence dashboards that drive strategic decisions.
+                        </p>
+                    </div>
+                </div>
+                <div class="about-stats" data-aos="fade-left">
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-count="15">0</h3>
+                            <p class="stat-label">Major Projects</p>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-count="10">0</h3>
+                            <p class="stat-label">Tech Stacks</p>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-count="4">0</h3>
+                            <p class="stat-label">Specializations</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tech-stack" class="tech-stack-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">// Technology Arsenal</span>
+                <h2 class="section-title">Core <span class="gradient-text">Tech Stack</span></h2>
+                <p class="section-subtitle">Multi-layered expertise across the computing spectrum</p>
+            </div>
+
+            <div class="tech-categories">
+                <!-- AI & Computer Vision -->
+                <div class="tech-category" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tech-card glass-card">
+                        <div class="tech-header">
+                            <div class="tech-icon ai-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3>AI & Computer Vision</h3>
+                        </div>
+                        <div class="tech-items">
+                            <div class="tech-item">
+                                <i class="fab fa-python"></i>
+                                <span>Python</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="95"></div>
+                                </div>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-eye"></i>
+                                <span>OpenCV</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-search-location"></i>
+                                <span>Object Detection</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="88"></div>
+                                </div>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-project-diagram"></i>
+                                <span>TensorFlow/PyTorch</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Engineering -->
+                <div class="tech-category" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tech-card glass-card">
+                        <div class="tech-header">
+                            <div class="tech-icon data-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h3>Data Engineering</h3>
+                        </div>
+                        <div class="tech-items">
+                            <div class="tech-item">
+                                <i class="fas fa-database"></i>
+                                <span>SQL</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="93"></div>
+                                </div>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Power BI</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="92"></div>
+                                </div>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-table"></i>
+                                <span>Pandas / NumPy</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-code-branch"></i>
+                                <span>DAX / M-Code</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="87"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Engineering Tools -->
+                <div class="tech-category" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tech-card glass-card">
+                        <div class="tech-header">
+                            <div class="tech-icon tools-icon">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <h3>Engineering Tools</h3>
+                        </div>
+                        <div class="tech-items">
+                            <div class="tech-item">
+                                <i class="fas fa-wave-square"></i>
+                                <span>MATLAB</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="88"></div>
+                                </div>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-signal"></i>
+                                <span>DSP (Signal Processing)</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-image"></i>
+                                <span>Image Processing</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Low-level & Hardware -->
+                <div class="tech-category" data-aos="fade-up" data-aos-delay="400">
+                    <div class="tech-card glass-card">
+                        <div class="tech-header">
+                            <div class="tech-icon hardware-icon">
+                                <i class="fas fa-microchip"></i>
+                            </div>
+                            <h3>Low-level & Hardware</h3>
+                        </div>
+                        <div class="tech-items">
+                            <div class="tech-item">
+                                <i class="fas fa-memory"></i>
+                                <span>VHDL</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="82"></div>
+                                </div>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-cogs"></i>
+                                <span>Assembly</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="80"></div>
+                                </div>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fab fa-cuttlefish"></i>
+                                <span>C++</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="88"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">// Featured Work</span>
+                <h2 class="section-title">Case <span class="gradient-text">Studies</span></h2>
+                <p class="section-subtitle">Deep-dive into production-grade engineering solutions</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: Traffic Motion Detection -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-header">
+                        <div class="project-icon traffic-icon">
+                            <i class="fas fa-traffic-light"></i>
+                        </div>
+                        <div class="project-badge">Computer Vision / AI</div>
+                    </div>
+                    <h3 class="project-title">Traffic Motion Detection AI Agent</h3>
+                    <p class="project-description">
+                        An intelligent AI agent that leverages Computer Vision (OpenCV + Python) to detect, track, and
+                        monitor real-time traffic flow and vehicle movement across video feeds. The system employs
+                        advanced motion vector analysis to identify congestion patterns, vehicle speed estimation, and
+                        generates visual heatmaps for traffic density monitoring.
+                    </p>
+                    <div class="project-features">
+                        <span><i class="fas fa-check-circle"></i> Real-time Object Detection (YOLO)</span>
+                        <span><i class="fas fa-check-circle"></i> Motion Vector Analysis</span>
+                        <span><i class="fas fa-check-circle"></i> Congestion Detection Algorithm</span>
+                        <span><i class="fas fa-check-circle"></i> Visual Heatmap Generation</span>
+                        <span><i class="fas fa-check-circle"></i> Multi-lane Vehicle Tracking</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">OpenCV</span>
+                        <span class="tech-badge">YOLO</span>
+                        <span class="tech-badge">NumPy</span>
+                        <span class="tech-badge">Object Detection</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#contact" class="project-link">
+                            <span>Learn More</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Otlob -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-header">
+                        <div class="project-icon otlob-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div class="project-badge">Full-Stack / Database Architecture</div>
+                    </div>
+                    <h3 class="project-title">Otlob — Multi-Tenant Food Ordering Platform</h3>
+                    <p class="project-description">
+                        A scalable multi-tenant food ordering platform architected for high-volume restaurant
+                        operations. Features comprehensive restaurant management, customer ordering system with
+                        real-time order tracking, delivery coordination, and a powerful admin dashboard. Built with
+                        robust normalized database schema supporting multiple restaurants, complex menu hierarchies, and
+                        transaction management.
+                    </p>
+                    <div class="project-features">
+                        <span><i class="fas fa-check-circle"></i> Multi-Tenant Architecture</span>
+                        <span><i class="fas fa-check-circle"></i> Real-time Order Tracking</span>
+                        <span><i class="fas fa-check-circle"></i> Restaurant Management System</span>
+                        <span><i class="fas fa-check-circle"></i> Normalized Database Design</span>
+                        <span><i class="fas fa-check-circle"></i> RESTful API Backend</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Full-Stack</span>
+                        <span class="tech-badge">SQL</span>
+                        <span class="tech-badge">Database Design</span>
+                        <span class="tech-badge">REST API</span>
+                        <span class="tech-badge">System Architecture</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#contact" class="project-link">
+                            <span>Learn More</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3: NYC 311 Analytics -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-header">
+                        <div class="project-icon nyc-icon">
+                            <i class="fas fa-city"></i>
+                        </div>
+                        <div class="project-badge">Data Engineering / Visualization</div>
+                    </div>
+                    <h3 class="project-title">NYC 311 Service Analytics</h3>
+                    <p class="project-description">
+                        Large-scale data engineering project analyzing millions of NYC 311 public service requests.
+                        Designed and implemented a complete ETL pipeline for data cleaning, transformation, and
+                        normalization. Built interactive Power BI dashboards featuring trend analysis, borough-level
+                        breakdowns, service category insights, and executive KPI monitoring for city operational
+                        efficiency.
+                    </p>
+                    <div class="project-features">
+                        <span><i class="fas fa-check-circle"></i> ETL Pipeline (Extract-Transform-Load)</span>
+                        <span><i class="fas fa-check-circle"></i> Large-Scale Data Cleaning</span>
+                        <span><i class="fas fa-check-circle"></i> Interactive Dashboards</span>
+                        <span><i class="fas fa-check-circle"></i> Trend & Pattern Analysis</span>
+                        <span><i class="fas fa-check-circle"></i> Borough-Level Insights</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">Pandas</span>
+                        <span class="tech-badge">Power BI</span>
+                        <span class="tech-badge">SQL</span>
+                        <span class="tech-badge">Data Visualization</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#contact" class="project-link">
+                            <span>Learn More</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 4: Lava Analytics -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="project-header">
+                        <div class="project-icon lava-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="project-badge">Business Intelligence / Reporting</div>
+                    </div>
+                    <h3 class="project-title">Lava Analytics</h3>
+                    <p class="project-description">
+                        A sophisticated business-centric analytics and reporting tool designed specifically for
+                        contracting and supplies companies. Features automated report generation, supply chain KPIs,
+                        comprehensive cost analysis, inventory tracking, and executive dashboards. Built using Power BI
+                        with advanced DAX formulas and M-Code transformations for complex business logic calculations.
+                    </p>
+                    <div class="project-features">
+                        <span><i class="fas fa-check-circle"></i> Automated Report Generation</span>
+                        <span><i class="fas fa-check-circle"></i> Supply Chain KPI Tracking</span>
+                        <span><i class="fas fa-check-circle"></i> Cost Analysis & Forecasting</span>
+                        <span><i class="fas fa-check-circle"></i> Executive Dashboards</span>
+                        <span><i class="fas fa-check-circle"></i> Advanced DAX Calculations</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Power BI</span>
+                        <span class="tech-badge">DAX</span>
+                        <span class="tech-badge">M-Code</span>
+                        <span class="tech-badge">Power Query</span>
+                        <span class="tech-badge">SQL</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#contact" class="project-link">
+                            <span>Learn More</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Section -->
+    <section id="academic" class="academic-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">// Academic Excellence</span>
+                <h2 class="section-title">Engineering <span class="gradient-text">Highlights</span></h2>
+                <p class="section-subtitle">Core computer engineering coursework and projects</p>
+            </div>
+
+            <div class="academic-grid">
+                <!-- DSP Project -->
+                <div class="academic-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="academic-icon dsp-icon">
+                        <i class="fas fa-wave-square"></i>
+                    </div>
+                    <h3>Digital Signal Processing (DSP)</h3>
+                    <p class="academic-description">
+                        MATLAB-based mini-project implementing advanced signal analysis techniques including Fast
+                        Fourier Transform (FFT), digital filtering (IIR/FIR), frequency domain transformations, noise
+                        reduction algorithms, and spectral analysis. Focused on real-world applications in audio
+                        processing and communications.
+                    </p>
+                    <div class="academic-topics">
+                        <span><i class="fas fa-signal"></i> FFT & Frequency Analysis</span>
+                        <span><i class="fas fa-filter"></i> Digital Filtering (IIR/FIR)</span>
+                        <span><i class="fas fa-chart-area"></i> Spectral Analysis</span>
+                        <span><i class="fas fa-volume-mute"></i> Noise Reduction</span>
+                    </div>
+                    <div class="academic-tech">
+                        <span class="tech-badge">MATLAB</span>
+                        <span class="tech-badge">Signal Processing</span>
+                        <span class="tech-badge">FFT</span>
+                    </div>
+                </div>
+
+                <!-- Computer Graphics -->
+                <div class="academic-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="academic-icon graphics-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Computer Graphics</h3>
+                    <p class="academic-description">
+                        Developed a full-featured game using Python with focus on 3D rendering pipelines, transformation
+                        matrices, lighting models (Phong/Gouraud), texture mapping, and game physics. Implemented custom
+                        rendering engine with collision detection, particle systems, and optimized game loop
+                        architecture.
+                    </p>
+                    <div class="academic-topics">
+                        <span><i class="fas fa-cube"></i> 3D Rendering Pipeline</span>
+                        <span><i class="fas fa-lightbulb"></i> Lighting & Shading Models</span>
+                        <span><i class="fas fa-vector-square"></i> Transformation Matrices</span>
+                        <span><i class="fas fa-atom"></i> Physics & Collision</span>
+                    </div>
+                    <div class="academic-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">OpenGL/PyGame</span>
+                        <span class="tech-badge">3D Graphics</span>
+                    </div>
+                </div>
+
+                <!-- Image Processing -->
+                <div class="academic-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="academic-icon image-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Image Processing</h3>
+                    <p class="academic-description">
+                        Implementation of advanced image manipulation and enhancement algorithms from scratch. Developed
+                        convolution operations, edge detection (Sobel, Canny), morphological operations (erosion,
+                        dilation), histogram equalization, image segmentation, and feature extraction techniques for
+                        object recognition applications.
+                    </p>
+                    <div class="academic-topics">
+                        <span><i class="fas fa-border-style"></i> Edge Detection (Sobel/Canny)</span>
+                        <span><i class="fas fa-adjust"></i> Convolution & Filtering</span>
+                        <span><i class="fas fa-shapes"></i> Morphological Operations</span>
+                        <span><i class="fas fa-cut"></i> Image Segmentation</span>
+                    </div>
+                    <div class="academic-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">NumPy</span>
+                        <span class="tech-badge">OpenCV</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">// Let's Connect</span>
+                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle">Ready to discuss your next engineering challenge?</p>
+            </div>
+
+            <div class="contact-content">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper" data-aos="fade-right">
+                    <div class="glass-card">
+                        <h3 class="form-title">
+                            <i class="fas fa-file-contract"></i>
+                            Request a Proposal
+                        </h3>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company / Organization</label>
+                                <input type="text" id="company" name="company">
+                            </div>
+                            <div class="form-group">
+                                <label for="project-type">Project Type</label>
+                                <select id="project-type" name="project-type" required>
+                                    <option value="">Select a category</option>
+                                    <option value="ai-cv">AI & Computer Vision</option>
+                                    <option value="data-engineering">Data Engineering & Analytics</option>
+                                    <option value="full-stack">Full-Stack Development</option>
+                                    <option value="business-intelligence">Business Intelligence</option>
+                                    <option value="signal-processing">Signal/Image Processing</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Project Details</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <span>Submit Proposal Request</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                        <div id="form-status" class="form-status"></div>
+                    </div>
+                </div>
+
+                <!-- Contact Info & Links -->
+                <div class="contact-info-wrapper" data-aos="fade-left">
+                    <div class="contact-links">
+                        <!-- GitHub -->
+                        <a href="https://github.com/username" target="_blank"
+                            class="contact-card glass-card github-card">
+                            <div class="contact-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>GitHub</h4>
+                                <p>View my code repositories</p>
+                                <span class="link-arrow">github.com/username <i
+                                        class="fas fa-external-link-alt"></i></span>
+                            </div>
+                        </a>
+
+                        <!-- WhatsApp -->
+                        <a href="https://wa.me/1234567890" target="_blank"
+                            class="contact-card glass-card whatsapp-card">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>WhatsApp</h4>
+                                <p>Quick chat & consultations</p>
+                                <span class="link-arrow">+1 234 567 890 <i class="fas fa-external-link-alt"></i></span>
+                            </div>
+                        </a>
+
+                        <!-- Email -->
+                        <a href="mailto:engineer@example.com" class="contact-card glass-card email-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>Professional inquiries</p>
+                                <span class="link-arrow">engineer@example.com <i
+                                        class="fas fa-external-link-alt"></i></span>
+                            </div>
+                        </a>
+
+                        <!-- LinkedIn -->
+                        <a href="https://linkedin.com/in/username" target="_blank"
+                            class="contact-card glass-card linkedin-card">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>LinkedIn</h4>
+                                <p>Professional network</p>
+                                <span class="link-arrow">Connect with me <i class="fas fa-external-link-alt"></i></span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Quick Info -->
+                    <div class="quick-info glass-card">
+                        <h4><i class="fas fa-clock"></i> Response Time</h4>
+                        <p>Typically within 24-48 hours</p>
+                        <div class="info-divider"></div>
+                        <h4><i class="fas fa-map-marker-alt"></i> Availability</h4>
+                        <p>Open to remote & on-site projects</p>
+                        <div class="info-divider"></div>
+                        <h4><i class="fas fa-briefcase"></i> Collaboration</h4>
+                        <p>Contract, Full-time, & Consulting</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>
+                    <span class="logo-text">Eng.Abdelhalim Garfy</span>
+                    <span class="logo-bracket">/&gt;</span>
+                </div>
+                <p class="footer-tagline">Engineering Intelligence — From Silicon to Systems</p>
+                <div class="footer-social">
+                    <a href="https://github.com/username" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/username" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:engineer@example.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://wa.me/1234567890" target="_blank" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+                <p class="footer-copyright">
+                    &copy; 2026 Computer Engineer & AI Specialist. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-top" class="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/matrix-bg.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
